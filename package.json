@@ -1,0 +1,71 @@
+{
+  "name": "river-city-roofing-services",
+  "version": "1.0.0",
+  "description": "Professional website for River City Roofing Services - Orlando, Florida roofing contractor",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "dev": "npx http-server -p 8000 -c-1",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests specified'",
+    "lint:html": "npx htmlhint index.html",
+    "lint:css": "npx stylelint css/styles.css",
+    "lint:js": "npx eslint js/main.js --config eslint.config.cjs",
+    "format": "npx prettier --write *.html css/*.css js/*.js",
+    "deploy": "netlify deploy --prod --dir ."
+  },
+  "keywords": [
+    "roofing",
+    "contractor",
+    "orlando",
+    "florida",
+    "commercial-roofing",
+    "residential-roofing",
+    "roof-repair",
+    "licensed-contractor",
+    "rcrs",
+    "river-city-roofing"
+  ],
+  "author": {
+    "name": "River City Roofing Services",
+    "phone": "386-259-0609",
+    "license": "CCC# 1336727",
+    "location": "Orlando, Florida"
+  },
+  "license": "UNLICENSED",
+  "homepage": "https://rivercityroofing.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rivercityroofing/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rivercityroofing/website/issues",
+    "email": "info@rivercityroofing.com"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.34.0",
+    "eslint": "^8.0.0",
+    "htmlhint": "^1.1.4",
+    "http-server": "^14.0.0",
+    "netlify-cli": "^15.0.0",
+    "prettier": "^3.0.0",
+    "stylelint": "^15.0.0",
+    "stylelint-config-standard": "^34.0.0"
+  },
+  "browserslist": [
+    "defaults",
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "private": true,
+  "sideEffects": false,
+  "type": "module",
+  "dependencies": {
+    "cypress": "^14.5.4"
+  }
+}
